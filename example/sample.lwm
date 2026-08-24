@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lwm xmlns="http://lit.dev-pack.org/xml/lwm" version="0.1">
+  <Meta>
+    <title>題名</title>
+    <subtitle>副題</subtitle>
+    <author>作者</author>
+    <kind>sample</kind>
+    <createdAt>2026-08-24</createdAt>
+  </Meta>
+  <Work lang="{iso1}ja">
+      <Stanze nr="1">
+        <Verse>
+          <Foot>
+            <Text>本文本文</Text>
+            <Ruby>るび<shy />るび</Ruby>
+          </Foot>
+        </Verse>
+      </Stanze>
+  </Work>
+</lwm>
