@@ -8,6 +8,7 @@ repository: https://github.com/halka9000stg/Litbook.git
 environment:
   sdk: ">=3.12.0 <4.0.0"
 dependencies:
+  xml_parser: ^1.0.0
   intl: ^0.20.3
 topics:
   - literature
