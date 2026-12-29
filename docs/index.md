@@ -9,7 +9,7 @@ LWTM: Literature Work Temporary Markup-language
 
 LWLM: Literature Work Living Markup-language
 
-- version 1.0 (under development)
+- [version 1.0](./spec/lwlm_1.0.md) (under development)
 
 ## スキーマ
 
