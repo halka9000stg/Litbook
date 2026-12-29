@@ -13,5 +13,5 @@ LWLM: Literature Work Living Markup-language
 
 ## スキーマ
 
-- DTD: lwm.dtd (未整備)
-- XML Schema: lwm.xsd (未整備)
+- DTD: [lwm.dtd](./schema/lwm.dtd)
+- XML Schema: [lwm.xsd](./schema/lwm.xsd)
